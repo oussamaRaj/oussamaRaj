@@ -16,7 +16,7 @@ Una web para que los clientes de un negocio reserven solos y el dueño lleve su 
 - **Avisos:** correos de confirmación y un recordatorio el día antes.
 - **Pruebas:** más de 160 automáticas, con una base de datos PostgreSQL de verdad. Comprueban, por ejemplo, que un negocio no pueda ver los datos de otro.
 
-Hecha con Java 21, Spring Boot, Spring Security (JWT), PostgreSQL, Flyway, HTML, CSS y JavaScript. El código es privado, pero puedo enseñarlo en una entrevista.
+Hecha con Java 21, Spring Boot, Spring Security (JWT), PostgreSQL, Flyway, HTML, CSS y JavaScript. El código está en [CitaSencilla](https://github.com/oussamaRaj/CitaSencilla).
 
 ## AppNotas
 
